@@ -1,1 +1,63 @@
 @import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-ibm-plex-sans), "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-fira-code), "Fira Code", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  /* Surfaces */
+  --bg-canvas: #020617;
+  --bg-surface: #0E1223;
+  --bg-surface-muted: #1A1E2F;
+  --bg-surface-hover: #1E293B;
+
+  /* Borders & Focus */
+  --border-subtle: #1E293B;
+  --border-default: #334155;
+  --ring-focus: #38BDF8;
+
+  /* Text Hierarchy */
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+
+  /* Semantic Financial States */
+  --status-positive: #22C55E;
+  --status-positive-bg: rgba(34, 197, 94, 0.12);
+  --status-positive-border: rgba(34, 197, 94, 0.35);
+
+  --status-danger: #EF4444;
+  --status-danger-bg: rgba(239, 68, 68, 0.14);
+  --status-danger-border: rgba(239, 68, 68, 0.40);
+
+  --status-warning: #F59E0B;
+  --status-warning-bg: rgba(245, 158, 11, 0.12);
+  --status-warning-border: rgba(245, 158, 11, 0.35);
+
+  --status-info: #38BDF8;
+  --status-info-bg: rgba(56, 189, 248, 0.12);
+
+  /* Chart Series */
+  --chart-inflow: #22C55E;
+  --chart-outflow: #64748B;
+  --chart-cash-line: #38BDF8;
+  --chart-trough-zone: rgba(239, 68, 68, 0.14);
+}
+
+html {
+  color-scheme: dark;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

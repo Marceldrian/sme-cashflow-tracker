@@ -1,7 +1,6 @@
+import { CashflowDashboard } from '@/components/CashflowDashboard'
+import { SEED_DATA } from '@/lib/seed-data'
+
 export default function HomePage() {
-  return (
-    <main className="p-8">
-      <h1 className="text-xl font-semibold">SME Cashflow, Invoicing &amp; Margin Tracker</h1>
-    </main>
-  )
+  return <CashflowDashboard initialData={SEED_DATA} />
 }
